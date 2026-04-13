@@ -397,4 +397,3 @@ if not df.empty:
 
 else:
     st.markdown("")
-    st.info("⏳ Awaiting data ingestion… Please check your Kafka Producer and `youtube.csv`.")
